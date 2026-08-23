@@ -1,0 +1,16 @@
+From: "Support" <support@google.com>
+To: "User" <user@example.com>
+Subject: Security Alert
+Date: Wed, 10 May 2026 10:00:00 +0000
+Authentication-Results: mx.google.com; spf=pass (google.com: domain of support@google.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=support@google.com; dkim=pass header.i=@google.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41]) by mx.google.com with SMTPS id 123456789; Wed, 10 May 2026 10:00:00 +0000
+Content-Type: text/plain; charset="UTF-8"
+
+Hi there,
+
+We wanted to let you know that a new device logged into your account.
+If this was you, you don't need to do anything. If this wasn't you, please go to your account settings to secure your account.
+
+Best,
+The Google Team
+https://myaccount.google.com/

@@ -1,0 +1,40 @@
+Delivered-To: employee@stjosephs.edu.in
+Received: from unknown (unknown [185.220.101.47])
+	by mx.stjosephs.edu.in with SMTP id x9-20020a17091a
+	for <employee@stjosephs.edu.in>; Tue, 18 Aug 2026 03:47:11 -0700 (PDT)
+Received: from mail.micros0ft-support.com (mail.micros0ft-support.com [185.220.101.47])
+        by relay.suspicious-host.net with SMTP id z2j9;
+        Tue, 18 Aug 2026 03:47:05 -0700 (PDT)
+Authentication-Results: mx.stjosephs.edu.in;
+       spf=fail (mx.stjosephs.edu.in: domain of security@micros0ft-support.com does not designate 185.220.101.47 as permitted sender) smtp.mailfrom=security@micros0ft-support.com;
+       dkim=fail (signature did not verify) header.i=@micros0ft-support.com;
+       dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=micros0ft-support.com
+From: Microsoft Account Team <security@micros0ft-support.com>
+Reply-To: verify-team@micros0ft-support.com
+To: employee@stjosephs.edu.in
+Subject: URGENT: Your account will be suspended in 24 hours - Verify Now
+Date: Tue, 18 Aug 2026 03:47:00 -0700
+Message-ID: <9f2a1.998877@micros0ft-support.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Valued Customer,
+
+We have detected unusual sign-in activity on your Microsoft account.
+Your account will be suspended in 24 hours unless you verify your
+identity immediately.
+
+This is your final notice. Act now to avoid permanent loss of access
+to your files, emails, and OneDrive data.
+
+Click here immediately to confirm your password and restore access:
+http://micros0ft-support-verify.tk/secure-login?ref=8827alsk29
+
+If you do not verify your account within 24 hours, all data will be
+permanently deleted in accordance with our security policy.
+
+Failure to act urgently may result in unauthorized access to your
+financial information.
+
+Microsoft Account Security Team
+This is an automated message, please do not reply.

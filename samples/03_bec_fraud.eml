@@ -1,0 +1,40 @@
+Delivered-To: finance@stjosephs.edu.in
+Received: from unknown (unknown [103.211.54.19])
+	by mx.stjosephs.edu.in with SMTP id r7-20020a17091b
+	for <finance@stjosephs.edu.in>; Wed, 19 Aug 2026 07:02:44 -0700 (PDT)
+Received: from smtp.gmai1.com (smtp.gmai1.com [103.211.54.19])
+        by relay-node-3.freehost.net with SMTP id kk3p;
+        Wed, 19 Aug 2026 07:02:38 -0700 (PDT)
+Authentication-Results: mx.stjosephs.edu.in;
+       spf=fail (mx.stjosephs.edu.in: domain of principal.office@gmai1.com does not designate 103.211.54.19 as permitted sender) smtp.mailfrom=principal.office@gmai1.com;
+       dkim=none (no signature present);
+       dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=gmai1.com
+From: Dr. R. Principal <principal.office@gmai1.com>
+Reply-To: principal.urgent@gmai1.com
+To: finance@stjosephs.edu.in
+Subject: Confidential - Immediate wire transfer required
+Date: Wed, 19 Aug 2026 07:02:30 -0700
+Message-ID: <bec7712.4455@gmai1.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+I'm currently in a closed-door accreditation meeting and cannot take
+calls. I need you to process an urgent wire transfer today before
+2 PM to finalize a vendor contract - this is time-sensitive and
+confidential, please do not discuss with anyone else in the office
+right now.
+
+Transfer INR 4,85,000 to the following account and confirm once done:
+
+Account Name: Vendor Solutions Pvt Ltd
+Account No: 0021445872291
+IFSC: HDFC0009988
+
+Please treat this as urgent and confirm immediately once the transfer
+is complete. I will explain the full context when I'm back in office.
+
+Regards,
+Dr. R. Principal
+(Sent from mobile)

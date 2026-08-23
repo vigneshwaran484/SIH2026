@@ -1,0 +1,37 @@
+Delivered-To: employee@stjosephs.edu.in
+Received: from unknown (unknown [45.135.232.19])
+	by mx.stjosephs.edu.in with SMTP id q4-20020a17091c
+	for <employee@stjosephs.edu.in>; Thu, 20 Aug 2026 11:20:09 -0700 (PDT)
+Received: from mailer.rewardz-hub.com (mailer.rewardz-hub.com [45.135.232.19])
+        by relay.bulkmail-out.net with SMTP id vt8m;
+        Thu, 20 Aug 2026 11:20:01 -0700 (PDT)
+Authentication-Results: mx.stjosephs.edu.in;
+       spf=pass (mx.stjosephs.edu.in: domain of offers@rewardz-hub.com designates 45.135.232.19 as permitted sender) smtp.mailfrom=offers@rewardz-hub.com;
+       dkim=pass header.i=@rewardz-hub.com header.s=default header.b=aa11bb;
+       dmarc=none (p=NONE sp=NONE dis=NONE) header.from=rewardz-hub.com
+From: RewardzHub Offers <offers@rewardz-hub.com>
+Reply-To: offers@rewardz-hub.com
+To: employee@stjosephs.edu.in
+Subject: You've been selected - claim your reward before it expires
+Date: Thu, 20 Aug 2026 11:20:00 -0700
+Message-ID: <mkt5521.7788@rewardz-hub.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+Congratulations! Based on your recent activity, you have been
+selected to claim a limited-time reward. This offer expires soon,
+so please confirm your details as soon as possible to avoid missing
+out.
+
+Claim your reward here:
+http://rewardz-hub.com/claim?id=7841ndks82&track=email
+
+Please verify your email and shipping address to proceed. Only a
+limited number of rewards remain, so act now.
+
+Best regards,
+RewardzHub Team
+
+To unsubscribe, click here.

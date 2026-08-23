@@ -1,0 +1,36 @@
+Delivered-To: employee@stjosephs.edu.in
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com [209.85.220.41])
+	by mx.stjosephs.edu.in with ESMTPS id a1-20020a17090a0b8100b0027e
+	for <employee@stjosephs.edu.in>; Mon, 17 Aug 2026 09:12:03 -0700 (PDT)
+Received: by mail-sor-f41.google.com with SMTP id b12so8471234abc.9
+        for <employee@stjosephs.edu.in>; Mon, 17 Aug 2026 09:12:02 -0700 (PDT)
+Authentication-Results: mx.stjosephs.edu.in;
+       spf=pass (google.com: domain of notifications@github.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=notifications@github.com;
+       dkim=pass header.i=@github.com header.s=google header.b=xYz123;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=github.com
+From: GitHub <notifications@github.com>
+Reply-To: notifications@github.com
+To: employee@stjosephs.edu.in
+Subject: [vigneshwaran484/SecureTasks] CI pipeline passed on main (Build #142)
+Date: Mon, 17 Aug 2026 09:12:00 -0700
+Message-ID: <abc123.1234567@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Vigneshwaran,
+
+Good news — the CI pipeline for SecureTasks completed successfully on
+the main branch.
+
+Build #142
+Commit: 7f3a9c2 "fix: resolve OIDC subject mismatch in cd.yml"
+Status: All checks passed (lint, SAST, secrets scan, dependency scan,
+container scan)
+
+View the full run:
+https://github.com/vigneshwaran484/SecureTasks/actions/runs/18234567
+
+You are receiving this because you are subscribed to this repository.
+
+Thanks,
+The GitHub Team

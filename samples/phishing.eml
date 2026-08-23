@@ -1,0 +1,21 @@
+From: "Apple Support" <support@appie.com>
+Reply-To: "Hacker" <hacker@evil.com>
+To: "Victim" <victim@example.com>
+Subject: URGENT: Your account will be suspended!
+Date: Wed, 10 May 2026 10:00:00 +0000
+Authentication-Results: mx.example.com; spf=fail (example.com: domain of support@appie.com does not designate 103.25.56.78 as permitted sender) smtp.mailfrom=support@appie.com; dkim=fail; dmarc=fail
+Received: from unknown-sender.ru (unknown-sender.ru. [103.25.56.78]) by mx.example.com; Wed, 10 May 2026 10:00:00 +0000
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+Urgent action required! We have detected an unauthorized login attempt on your account.
+Your account will be suspended in 24 hours if you do not verify your account.
+
+Click here immediately to confirm your password and restore access:
+http://103.25.56.78/login/secure
+
+Do not ignore this message.
+
+Thanks,
+Support Team
